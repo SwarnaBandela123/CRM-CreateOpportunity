@@ -4,6 +4,8 @@ Automated browser tests for the Opportunity area of our Dynamics 365 Sales Hub a
 
 ## What the suite covers
 
+The suite automates 15 of the 74 scenarios in our test catalog: UI_01 to UI_05, CR_01 to CR_03, CR_07, CR_08 and FV_01 to FV_05. The latest full run, on 10 December 2026, had 22 checks pass, none fail, and one skipped on purpose (CR_04).
+
 | Area | Scenarios | File |
 |---|---|---|
 | Opportunity UI | UI_01 to UI_05 | `tests/ui.spec.ts` |
